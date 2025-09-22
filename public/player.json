@@ -1,0 +1,92 @@
+[
+  {
+    "player_name": "Shakib Al Hasan",
+    "player_image": "https://i.ibb.co.com/YF3Kv8WP/Shakib-Al-Hasan-Bangladeshi-cricket-player-free-HD-PNG-1696592199-95921327.webp",
+    "country": "Bangladesh",
+    "playing_role": "All-Rounder",
+    "rating": 9.5,
+    "price_usd": 66000,
+    "bat_style": "Left-handed",
+    "ball_style": "Slow Left-arm Orthodox"
+  },
+  {
+    "player_name": "Tamim Iqbal",
+    "player_image": "https://i.ibb.co.com/ycGtBGpr/Tamim-Iqbal-Suffers-Heart-Attack-During-Dhaka-Premier-League-Match-Undergoes-Angioplasty-11zon.jpg",
+    "country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": 9.2,
+    "price_usd": 66000,
+    "bat_style": "Left-handed",
+    "ball_style": "Right-arm Off-break"
+  },
+  {
+    "player_name": "Liton Das",
+    "player_image": "https://i.ibb.co.com/ynH9nTGG/image-123625-1683119004.jpg",
+    "country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batsman",
+    "rating": 8.8,
+    "price_usd": 66000,
+    "bat_style": "Right-handed",
+    "ball_style": "N/A"
+  },
+  {
+    "player_name": "Sunil Narine",
+    "player_image": "https://i.ibb.co.com/nMDN6Qk1/Sunil-Narine.jpg",
+    "country": "West Indies",
+    "playing_role": "All-Rounder",
+    "rating": 9.0,
+    "price_usd": 80000,
+    "bat_style": "Left-handed",
+    "ball_style": "Right-arm Off-break"
+  },
+  {
+    "player_name": "Babar Azam",
+    "player_image": "https://i.ibb.co.com/20RxMMXZ/babar-azam-223312376-1x1.webp",
+    "country": "Pakistan",
+    "playing_role": "Batsman",
+    "rating": 9.4,
+    "price_usd": 70000,
+    "bat_style": "Right-handed",
+    "ball_style": "Right-arm Off-break"
+  },
+  {
+    "player_name": "Mustafizur Rahman",
+    "player_image": "https://i.ibb.co.com/FLtGsJnc/Mustafizur-Rahman.webp",
+    "country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.7,
+    "price_usd": 66000,
+    "bat_style": "Left-handed",
+    "ball_style": "Left-arm Medium"
+  },
+  {
+    "player_name": "Mushfiqur Rahim",
+    "player_image": "https://i.ibb.co.com/4wNq0fcr/Mushfiqur-Rahim.jpg",
+    "country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batsman",
+    "rating": 8.9,
+    "price_usd": 66000,
+    "bat_style": "Right-handed",
+    "ball_style": "N/A"
+  },
+  {
+    "player_name": "Andre Russell",
+    "player_image": "https://i.ibb.co.com/p6Hqg37v/Andre-Russell1.png",
+    "country": "West Indies",
+    "playing_role": "All-Rounder",
+    "rating": 9.3,
+    "price_usd": 70000,
+    "bat_style": "Right-handed",
+    "ball_style": "Right-arm Fast"
+  },
+  {
+    "player_name": "Taskin Ahmed",
+    "player_image": "https://i.ibb.co.com/xqc8vnXm/taskin.jpg",
+    "country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.5,
+    "price_usd": 66000,
+    "bat_style": "Left-handed",
+    "ball_style": "Right-arm Fast-Medium"
+  }
+]
